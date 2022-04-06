@@ -24,6 +24,11 @@
 * As an admin user, I would like to be able to be able to define who is a team lead and who isn't
 * As an admin user, I would like to have control over all posts, events, towers, teams and job sites and be able to create, edit and delete all of them
 
+### User
+
+
+### Team Lead
+
 
 
 ## Windventory
@@ -37,7 +42,6 @@
 * As a logged in user who is part of a team and job site I would like to be able to navigate to my job site tab so I can see everyone at my job site, job site notes, job site events, job site chat
 * As a logged in user who is part of a team and job site I would like to be able to navigate to my job site weather tab so I can see the weather forecast at my current site
 * As a logged in user who is part of a team and job site I would like to be able to navigate to my documentation tab so I can see all of the company documentation that I will need to reference
-
 
 
 ### Inventory Tab
