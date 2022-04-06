@@ -22,64 +22,33 @@
 
 ### Admin User
 * As an admin user, I would like to be able to be able to define who is a team lead and who isn't
-* As an admin user, I would like to have control over all posts, events, towers, teams and jobsites and be able to create, edit and delete all of them
+* As an admin user, I would like to have control over all posts, events, towers, teams and job sites and be able to create, edit and delete all of them
+
 
 
 ## Windventory
 ### User Home Page
-* As a logged in user, I would like to have a navigation bar.
-** So that I can see a list of all of my different lists and view my contacts
-As a logged in user, I would like to have a search bar
+* As a logged in user, I would like to have a navigation bar that displays my name and other pertinent information so I know I am logged in.
+* As a logged in user, I would like my homepage to display a list of all the current Job sites available for me to join so I can join a job site
+* As a logged in user who is a member of a job site I would like for my homepage to display all of the available teams to join so I can request to join a team
+* As a logged in user who is part of a team I would like to see my teams inventory displayed on my homepage so I can add to and track my inventory
+* As a logged in user who is part of a team I would like to to have a preferences bar on the left side of my screen with the options to display my Inventory, Team, Job site, Documentation, Weather and Chat so I can navigate to different areas of the site.
+* As a logged in user who is part of a team and job site I would like to be able to navigate to my team tab so I can see all of my teammates, team notes, team events, and team chat
+* As a logged in user who is part of a team and job site I would like to be able to navigate to my job site tab so I can see everyone at my job site, job site notes, job site events, job site chat
+* As a logged in user who is part of a team and job site I would like to be able to navigate to my job site weather tab so I can see the weather forecast at my current site
+* As a logged in user who is part of a team and job site I would like to be able to navigate to my documentation tab so I can see all of the company documentation that I will need to reference
 
-So that I can search for tasks by keywords
-As a logged in user, I want to be able to see my contacts
 
-I would like to be able to add contacts and remove contacts so that I can choose who I can give tasks to
-As a logged in user, I want to be able to see each contact's tasks
 
-So that I can see what tasks I've given them and whether they've been completed.
-Tasks (CRUD)
-As a logged in user, I would like to be able to see all my tasks, tasks that I've given others, and tasks that have been given to me
+### Inventory Tab
 
-So that I know what tasks I have.
-As a logged in user, I would like to be able to create tasks for myself and for my contacts
+### Job Site Tab
 
-So that I can add tasks to my list.
-As a logged in user, I would like to able to edit tasks I've created
+### Documentation Tab
 
-So that I can make changes if I need to.
-As a logged in user, I would like to be able to mark my tasks as completed
+### Weather Tab
 
-So that I can have a list of completed tasks.
-As a logged in user, I would like to be able to delete my tasks
-
-So that I no longer need to see them anymore.
-Lists (CRUD)
-As a logged in user, I would like to see my tasks organized by their due dates
-
-So that I know what's due today, tomorrow, etc.
-As a logged in user, I would like to see the different lists I have put my tasks in
-
-So that I can see my tasks organized according to lists.
-As a logged in user, I would like to be able to create a new list
-
-So that I can organize my tasks into different categories of lists.
-As a logged in user, I would like to be able to edit a list
-
-So that I can edit the list name without having to delete it.
-As a logged in user, I would like to be able to delete a list
-
-So that I can remove lists I no longer need.
-Comments (CRUD)
-As a logged in user, I would like to be able to see all the comments for a specific task
-
-So that I can read them.
-As a logged in user, I would like to be able to create a comment on a specific task
-
-So that I can leave comments for my contacts.
-As a logged in user, I would like to be able to edit a comment I made
-
-So that I can edit the comments I've created.
-As a logged in user, I would like to be able to delete a comment I made
-
-So that I can remove comments I've created.
+### User Team Tab
+* As a logged in user who is viewing the team tab, I would like to be able to create a new event for my team
+* As a logged in user who is viewing the team tab, I would like to be able to create a new note for my team
+* As a logged in user who is viewing the team tab, I would like to be able to chat with my teammates
