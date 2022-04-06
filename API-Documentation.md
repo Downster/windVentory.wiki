@@ -10,7 +10,7 @@ windVentory uses the following API Routes
 ### Users
 * PUT /api/users/:userId
 
-###Team Routes
+### Team Routes
 * GET /api/teams/
 * GET /api/teams/:teamId
 * POST /api/teams/
