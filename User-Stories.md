@@ -28,7 +28,7 @@
 ## Windventory
 ### User Home Page
 * As a logged in user, I would like to have a navigation bar.
-> So that I can see a list of all of my different lists and view my contacts
+** So that I can see a list of all of my different lists and view my contacts
 As a logged in user, I would like to have a search bar
 
 So that I can search for tasks by keywords
