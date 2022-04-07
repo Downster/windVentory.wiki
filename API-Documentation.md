@@ -23,6 +23,7 @@ windVentory uses the following API Routes
 * GET /jobsites/:jobsiteId/weather
 
 ### Tower Routes
+* POST /towers/
 * PUT /towers/:towerId
 
 ### Team Routes
