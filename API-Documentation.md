@@ -42,3 +42,13 @@ windVentory uses the following API Routes
 ### Documentation Routes
 
 
+### Notes Routes
+
+
+### Events Routes
+
+
+### Chat Routes
+* POST /chats
+
+
