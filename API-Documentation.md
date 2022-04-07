@@ -40,15 +40,36 @@ windVentory uses the following API Routes
 * GET /teams/:teamId/inventory
 
 ### Documentation Routes
+* GET /documentations/bladeservices
+* GET /documentations/safety
+* GET /documentations/windcorps
+* GET /documentations/bladeservices/:docId
+* GET /documentations/safety/:docId
+* GET /documentations/windcorps/:docId
 
 
 ### Notes Routes
+* GET /notes
+* GET /notes/:noteId
+* POST /notes/
+* PATCH /notes/:noteId
+* DELETE /notes/:noteId
 
-
-### Events Routes
 
 
 ### Chat Routes
 * POST /chats
 
+
+### Room Routes
+* GET /rooms/:roomId
+* POST /rooms/
+* PATCH /rooms/:roomId
+* DELETE /rooms/:roomId
+* GET /rooms/:roomId/chats
+
+### Event Routes
+* POST /events
+* DELETE /events/:eventId
+* PUT /events/:eventId
 
