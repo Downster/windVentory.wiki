@@ -1,62 +1,111 @@
+# User Stories
 ### Sign Up
+* As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+> * When I'm on the /signup page:
+I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
+I would like the website to log me in upon successful completion of the sign-up form.
+So that I can seamlessly access the site's functionality
+When I enter invalid data on the sign-up form:
+I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+So that I can try again without needing to refill forms I entered valid data into.
+Log in
+As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+When I'm on the /login page:
+I would like to be able to enter my email and password on a clearly laid out form.
+I would like the website to log me in upon successful completion of the log-in form.
+So that I can seamlessly access the site's functionality
+When I enter invalid data on the log-in form:
+I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+So that I can try again without needing to refill forms I entered valid data into.
+Demo User
+As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
+When I'm on either the /signup or /login pages:
+I can click on a Demo User button to log me in and allow me access as a normal user.
+So that I can test the site's features and functionality without needing to stop and enter credentials.
+Log Out
+As a logged-in user, I want to log out via an easy to find log out button on the navigation bar.
+While on any page of the site:
+I can log out of my account and be redirected to a page displaying recent questions.
+So that I can easily log out to keep my information secure.
+Hosting Spots
+Create Spots
+As a logged in user, I want to be able to post new Spots.
+When I'm on the /spots page:
+I can create and submit a new spot.
+So that other users can see my spots.
+Viewing Spots
+As a logged in or logged out user, I want to be able to view the spots that have been posted.
 
-* As an unregistered user, I want to be able to sign up for a website via the sign up link
-* When I'm on that sign up page, I would like to add my first name, last name, email, username, and password
-* I would like the website to log me in upon a successful completion.
-* When I enter invalid information in the signup form, I would like the website to inform me of the validations I failed to pass
+When I'm on the /spots page:
+I can view spots that have been posted.
+So that I can read and interact with the spots that were posted by other users.
+As a logged out user, I want to be able to view a specific spot and its associated reviews.
 
-### Login
+When I'm on the /spots/:id page:
+I can view the content of the Spot, as well as the associated reviews and information.
+So that I can read the Spot information and Reviews.
+As a logged in user, I want to be able to view a specific Spot and its associated Reviews and Bookings.
 
-* As a registered user, I would like to be able to login via the login form.
-* When I'm on the login page I would like to enter my username and password and I would like the website to log me in
-* As a registered user using invalid data I would like the website to inform me of the validations I failed to pass and repopulate the form with valid entries except my password
-
-### Demo User
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
-* When I'm on either the /signup or /login pages I can click on a Demo User button to log me in and allow me access as a normal user. So that I can test the site's features and functionality without needing to stop and enter credentials.
-
-### Log Out
-*As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
-*While on any page of the site I can log out of my account and be redirected to the homepage. 
-
-
-### User
-
-
-### Team Lead
-
-
-
-## Windventory
-### User Home Page
-* As a logged in user, I would like to have a navigation bar that displays my name and other pertinent information so I know I am logged in.
- 
-* As a logged in user, I would like my homepage to display a list of all the current Job sites available for me to join so I can join a job site
-* As a logged in user I would like to be able to access documentation even if I am not a member of a team or job site
-
-* As a logged in user who is a part of a job site, I would like to have a navigation table on the left side of my screen with the titles Job site, Team, Documentation
-* I would like the Job site title to have subtitles of Inventory, Chat, Members, Notes, Events and Weather and each subtitle navigates to its corresponding item
-* I would like the Team title to have subtitles of Inventory, Chat, Members, Notes, and Events and each subtitle navigates to its corresponding item
-* I would like the Documentation title to have subtitles of Blade Services, Safety, and Windcorps and each subtitle navigates to its corresponding item
-* As a logged in user who is a member of a job site I would like for my homepage to display the job sites current inventory
-* As a logged in user who is part of a team and job site I would like to be able to navigate to my job site tab so I can see everyone at my job site, job site notes, job site events, job site chat, and job site weather
-* As a logged in user who is part of a team and job site I would like to be able to navigate to my documentation tab so I can see all of the company documentation that I will need to reference
-
-
-### Job Site Tab
-* As a logged in user who is viewing the Job site tab, I would like to be able to view the towers at my current job site
-* As a logged in user who is viewing the Job site tab, I would like to be able to create a new tower at my current job site
-* As a logged in user who is viewing the Job site tab, I would like to be able to view the current members of my current job site
-* As a logged in user who is viewing the Job site tab, I would like to be able to view the my current job sites inventory
-* As a logged in user who is viewing the Job site tab, I would like to be able to view my current job sites notes
-* As a logged in user who is viewing the Job site tab, I would like to be able to view my current job sites events
-
-### Documentation Tab
-
-
-###  Team Tab
-* As a logged in user who is viewing the team tab, I would like to be able to create a new event for my team
-* As a logged in user who is viewing the team tab, I would like to be able to create a new note for my team
-* As a logged in user who is viewing the team tab, I would like to be able to chat with my teammates
-* As a logged in user who is viewing the team tab, I would like to be able to create a new team
-
+When I'm on the /spots/:id page:
+I can view the content of the Spot, as well as the associated Reviews and Bookings.
+So that I can read and interact with the Spot by adding my own Review or Booking the spot I am viewing.
+Updating Spots
+As a logged in user, I want to be able to edit my Spot by clicking an Edit button associated with the Spot anywhere that Spot appears.
+When I'm on the /spots, /spots/:id, or /users/:id/spots pages:
+I can click "Edit" to make permanent changes to Spots I have posted.
+So that I can fix any errors I make in my Spots information.
+Deleting Spots
+As a logged in user, I want to be able to delete my Spots by clicking a Delete button associated with the Spots anywhere that Spot appears.
+When I'm on the /spots, /spots/:id, or /users/:id/spots pages:
+I can click "Delete" to permanently delete a Spot I have posted.
+So that when I realize I shouldn't have publicly said something, I can easily remove it.
+Booking
+Create Booking
+As a logged in user, I want to be able to Book a Spot.
+When I'm on the /spots/:id page:
+I can Book a Spot if it is available.
+So that I can Book a Spot posted by another User.
+Viewing Bookings
+As a logged out user, I want to be able to view a specific Spot and the associated Bookings.
+When I'm on the /spots/:id page:
+I can view the content of the Spot, as well as the associated Bookings.
+So that I can see the Bookings associated with a specific Spot.
+As a logged in user, I want to be able to view a specific Spot and its associated Reviews and Bookings.
+When I'm on the /spots/:id page:
+I can view the content of the Spot, as well as the associated Reviews and Bookings.
+So that I can read and interact with the Reviews and Bookings posted by other Users.
+Updating Bookings
+As a logged in user, I want to be able to edit my Bookings by clicking an Edit button associated with the Booking.
+When I'm on the /spots/:id or /users/:id/spots pages:
+I can click "Edit" to make permanent changes to the Booking I have posted.
+So that I can fix any errors I make in my Bookings.
+Deleting Bookings
+As a logged in user, I want to be able to delete my Bookings by clicking a Delete button associated with the Bookings.
+When I'm on the /spots/:id or /users/:id/spots pages:
+I can click "Delete" to permanently delete a Booking I have posted.
+So that when I realize I shouldn't have Booked those dates, I can delete it.
+Reviews
+Create Reviews
+As a logged in user, I want to be able to leave a Review on a Spot.
+When I'm on the /spots/:id page:
+I can Review a Spot.
+So that I can let other users known about my experience.
+Viewing Reviews
+As a logged out user, I want to be able to view a specific Spot and the associated Reviews.
+When I'm on the /spots/:id page:
+I can view the content of the Spot, as well as the associated Reviews.
+So that I can see the Reviews associated with a specific Spot.
+As a logged in user, I want to be able to view a specific Spot and its associated Reviews.
+When I'm on the /spots/:id page:
+I can view the content of the Spot, as well as the associated Reviews.
+So that I can read the Reviews posted by other Users.
+Updating Reviews
+As a logged in user, I want to be able to edit my Reviews by clicking an Edit button associated with the Review.
+When I'm on the /spots/:id or /users/:id/spots pages:
+I can click "Edit" to make permanent changes to the Review I have posted.
+So that I can fix any errors I make in my Reviews.
+Deleting Reviews
+As a logged in user, I want to be able to delete my Reviews by clicking a Delete button associated with the Review.
+When I'm on the /spots/:id or /users/:id/spots pages:
+I can click "Delete" to permanently delete a Review I have posted.
+So that when I realize I shouldn't have left a Review, I can delete it.
