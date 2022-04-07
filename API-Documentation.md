@@ -20,8 +20,10 @@ windVentory uses the following API Routes
 * GET /jobsites/:jobsiteId/notes
 * GET /jobsites/:jobsiteId/events
 * GET /jobsites/:jobsiteId/towers
-* GET /jobsites/:jobsiteId/towers/:towerId
 * GET /jobsites/:jobsiteId/weather
+
+### Tower Routes
+* PUT /towers/:towerId
 
 ### Team Routes
 * GET /teams/
