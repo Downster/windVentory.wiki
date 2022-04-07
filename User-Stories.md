@@ -35,8 +35,7 @@
 ### User Home Page
 * As a logged in user, I would like to have a navigation bar that displays my name and other pertinent information so I know I am logged in.
 * As a logged in user, I would like to have a navigation table on the left side of my screen with the titles Jobsite, Team, Documentation
-
-*** I would like the Jobsite title to have subtitles of Inventory, Chat, Members
+> I would like the Jobsite title to have subtitles of Inventory, Chat, Members
  
 * As a logged in user, I would like my homepage to display a list of all the current Job sites available for me to join so I can join a job site
 * As a logged in user who is a member of a job site I would like for my homepage to display all of the available teams to join so I can request to join a team
