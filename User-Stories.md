@@ -32,14 +32,17 @@
       * I can log out of my account and be redirected to a page displaying recent questions.So that I can easily log out to keep my information secure.
 
 
-Hosting Spots
-Create Spots
-As a logged in user, I want to be able to post new Spots.
-When I'm on the /spots page:
-I can create and submit a new spot.
-So that other users can see my spots.
-Viewing Spots
-As a logged in or logged out user, I want to be able to view the spots that have been posted.
+# Job site
+
+### Create Job Site
+* As a logged in user, I want to be able to post new Job sites.
+    * When I'm on the /jobsites page:
+       * I can create and submit a new Job site.
+           * So that other users can see my spots.
+
+
+Viewing Job Sites
+* As a logged in or logged out user, I want to be able to view the Job Sites that have been posted.
 
 When I'm on the /spots page:
 I can view spots that have been posted.
