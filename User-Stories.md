@@ -38,6 +38,7 @@
 * As a logged in user, I want to be able to post new Job sites.
     * When I'm on the /jobsites page:
        * I can create and submit a new Job site so that other users can see my spots.
+         * I would like to be able to include the site name, the client, the amount of teams at the jobsite and the latitude and longitdue of the jobsite upon creation
 
 
 ## Viewing Job Sites
@@ -129,6 +130,8 @@
 
 # Materials
 ### Create Reviews
+
+# Weather
 As a logged in user, I want to be able to leave a Review on a Spot.
 When I'm on the /spots/:id page:
 I can Review a Spot.
