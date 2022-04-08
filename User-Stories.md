@@ -75,19 +75,17 @@
   * When I'm on the /jobsites/:id page:
      * I can view the Job sites weather by clicking on the weather button in the navigation area on the left so I can view the job site weather 
 
-When I'm on the /spots/:id page:
-I can view the content of the Spot, as well as the associated Reviews and Bookings.
-So that I can read and interact with the Spot by adding my own Review or Booking the spot I am viewing.
-Updating Spots
-As a logged in user, I want to be able to edit my Spot by clicking an Edit button associated with the Spot anywhere that Spot appears.
-When I'm on the /spots, /spots/:id, or /users/:id/spots pages:
-I can click "Edit" to make permanent changes to Spots I have posted.
-So that I can fix any errors I make in my Spots information.
-Deleting Spots
-As a logged in user, I want to be able to delete my Spots by clicking a Delete button associated with the Spots anywhere that Spot appears.
-When I'm on the /spots, /spots/:id, or /users/:id/spots pages:
-I can click "Delete" to permanently delete a Spot I have posted.
-So that when I realize I shouldn't have publicly said something, I can easily remove it.
+### Updating Job Sites
+* As a logged in user, I want to be able to edit my Job Site by clicking an Edit button associated with the Job Site anywhere that Job Site appears.
+   * When I'm on the /jobsites, or /jobsites/:id pages
+      * I can click "Edit" to make permanent changes to Spots I have posted so that I can fix any errors I make in my Job Site information.
+
+### Deleting Job Sites
+* As an admin user, I want to be able to delete a Jobsite by clicking a Delete button associated with the Job Site anywhere that Job Site appears.
+   * When I'm on the /jobsite, or /jobsite/:id pages
+     * I can click "Delete" to permanently delete a Job Site I have posted. So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
+
 Booking
 Create Booking
 As a logged in user, I want to be able to Book a Spot.
