@@ -46,15 +46,18 @@
    * When I'm on the /jobsites page:
       * I can view Job Sites that have been posted so that I can read and interact with and join the Job Sites that were posted by other users.
 
-* As a logged in user, I want to be able to view a specific Job Site and its inventory, teams, users, chats, notes, events and weather.
+* As a logged in user, I want to be able to view a specific Job Site and its inventory
    * When I'm on the /jobsites/:id page:
      * I can view the inventory of the Job site by default so I can monitor the inventory at my current jobsite
 
 
+* As a logged in user, I want to be able to view a specific Job Site and its users
+  * When I'm on the /jobsites/:id page:
+     * I can view the Job sites members by clicking on the members button in the navigation area on the left so I can send users messages
 
-
-
-As a logged in user, I want to be able to view a specific Spot and its associated Reviews and Bookings.
+* As a logged in user, I want to be able to view a specific Job Site and its teams
+  * When I'm on the /jobsites/:id page:
+     * I can view the Job sites teams by clicking on the teams button in the navigation area on the left so I can view the current teams and join a team
 
 When I'm on the /spots/:id page:
 I can view the content of the Spot, as well as the associated Reviews and Bookings.
