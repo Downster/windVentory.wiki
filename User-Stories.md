@@ -44,36 +44,40 @@
 * As a logged in user, I want to be able to view the Job Sites that have been posted.
 
    * When I'm on the /jobsites page:
-      * I can view Job Sites that have been posted so that I can read and interact with and join the Job Sites that were posted by other users.
+      * I can view Job Sites that have been posted so that I can join the Job Sites that were posted by other users.
 
-* As a logged in user, I want to be able to view a specific Job Site and its inventory
+* As a logged in user, I want to be able to view my specific Job Site and its inventory
    * When I'm on the /jobsites/:id page:
      * I can view the inventory of the Job site by default so I can monitor the inventory at my current jobsite
 
 
-* As a logged in user, I want to be able to view a specific Job Site and its users
+* As a logged in user, I want to be able to view my specific Job Site and its users
   * When I'm on the /jobsites/:id page:
      * I can view the Job sites members by clicking on the members button in the navigation area on the left so I can send users messages
 
-* As a logged in user, I want to be able to view a specific Job Site and its teams
+* As a logged in user who is part of a jobsite, I want to be able to view my specific Job Sites teams
   * When I'm on the /jobsites/:id page:
      * I can view the Job sites teams by clicking on the teams button in the navigation area on the left so I can view the current teams and join a team
 
-* As a logged in user, I want to be able to view a specific Job Site and its notes
+* As a logged in user  who is part of a jobsite, I want to be able to view my specific Job Sites notes
   * When I'm on the /jobsites/:id page:
      * I can view the Job sites notes by clicking on the notes button in the navigation area on the left so I can view the current notes of the job site I am at
 
-* As a logged in user, I want to be able to view a specific Job Site and its events
+* As a logged in user who is part of a jobsite, I want to be able to view my specific Job Sites events
   * When I'm on the /jobsites/:id page:
      * I can view the Job sites events by clicking on the events button in the navigation area on the left so I can view the current events
 
-* As a logged in user, I want to be able to view a specific Job Site and its chats
+* As a logged in user who is part of a jobsite, I want to be able to view my specific Job Sites chats
   * When I'm on the /jobsites/:id page:
      * I can view the Job sites chats by clicking on the chats button in the navigation area on the left so I can view the job site chat 
 
-* As a logged in user, I want to be able to view a specific Job Site and its weather
+* As a logged in user who is part of a jobsite, I want to be able to view my specific Job Sites weather
   * When I'm on the /jobsites/:id page:
      * I can view the Job sites weather by clicking on the weather button in the navigation area on the left so I can view the job site weather 
+
+* As a logged in user who is part of a jobsite, I want to be able to view my specific Job Sites towers
+  * When I'm on the /jobsites/:id page:
+     * I can view the Job sites towers by clicking on the weather button in the navigation area on the left so I can view the job sites towers
 
 ### Updating Job Sites
 * As a logged in user, I want to be able to edit my Job Site by clicking an Edit button associated with the Job Site anywhere that Job Site appears.
@@ -95,26 +99,36 @@
 
 ### Viewing Teams
 * As a logged in user, who is part of a jobsite I want to be able to view my team inventory.
-   * When I'm on the /spots/:id/teams/materials page:
+   * When I'm on the /jobsites/:id/teams/materials page:
       * I want my teams inventory to be displayed so that I can track my inventory
 
 * As a logged in user, who is part of a jobsite I want to be able to view my team members
-   * When I'm on the /spots/:id/teams/members page:
+   * When I'm on the /jobsites/:id/teams/members page:
      * I can view all my team members, and have the option to view their profile so I can see their preferences, increasing my work productivity
 
+* As a logged in user, who is part of a jobsite I want to be able to view my teams notes
+  * When I'm on the /jobsites/:id/teams/notes page:
+    * I can view all my teams notes, and who created it
 
-Updating Bookings
-As a logged in user, I want to be able to edit my Bookings by clicking an Edit button associated with the Booking.
-When I'm on the /spots/:id or /users/:id/spots pages:
-I can click "Edit" to make permanent changes to the Booking I have posted.
-So that I can fix any errors I make in my Bookings.
-Deleting Bookings
-As a logged in user, I want to be able to delete my Bookings by clicking a Delete button associated with the Bookings.
-When I'm on the /spots/:id or /users/:id/spots pages:
-I can click "Delete" to permanently delete a Booking I have posted.
-So that when I realize I shouldn't have Booked those dates, I can delete it.
-Reviews
-Create Reviews
+* As a logged in user, who is part of a jobsite I want to be able to view my teams events
+  * When I'm on the /jobsites/:id/teams/events page:
+    * I can view all my teams events, their due date and who created it
+
+
+### Updating Teams
+* As a logged in user who is a part of a jobsite, I want to be able to edit my Team by clicking an Edit button associated with the Team.
+   * When I'm on the /jobsites/:id/teams page:
+     * I can click "Edit" to make permanent changes to the team I have created so that I can fix any errors I make in my Bookings.
+
+
+### Deleting Teams
+* As a logged in user who is a part of a jobsite, I want to be able to delete my Team by clicking a Delete button associated with the team.
+    * When I'm on the /spots/:id/teams page:
+       *I can click "Delete" to permanently delete a Booking I have posted so that when my team is not on the jobsite, or the job is finished I can remove the team.
+
+
+# Materials
+### Create Reviews
 As a logged in user, I want to be able to leave a Review on a Spot.
 When I'm on the /spots/:id page:
 I can Review a Spot.
