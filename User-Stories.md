@@ -132,26 +132,34 @@
 ### Create Reviews
 
 # Weather
-As a logged in user, I want to be able to leave a Review on a Spot.
-When I'm on the /spots/:id page:
-I can Review a Spot.
-So that I can let other users known about my experience.
-Viewing Reviews
-As a logged out user, I want to be able to view a specific Spot and the associated Reviews.
-When I'm on the /spots/:id page:
-I can view the content of the Spot, as well as the associated Reviews.
-So that I can see the Reviews associated with a specific Spot.
-As a logged in user, I want to be able to view a specific Spot and its associated Reviews.
-When I'm on the /spots/:id page:
-I can view the content of the Spot, as well as the associated Reviews.
-So that I can read the Reviews posted by other Users.
-Updating Reviews
-As a logged in user, I want to be able to edit my Reviews by clicking an Edit button associated with the Review.
-When I'm on the /spots/:id or /users/:id/spots pages:
-I can click "Edit" to make permanent changes to the Review I have posted.
-So that I can fix any errors I make in my Reviews.
-Deleting Reviews
-As a logged in user, I want to be able to delete my Reviews by clicking a Delete button associated with the Review.
-When I'm on the /spots/:id or /users/:id/spots pages:
-I can click "Delete" to permanently delete a Review I have posted.
-So that when I realize I shouldn't have left a Review, I can delete it.
+
+### Viewing Weather
+
+* As a logged in user who is a part of a jobsite I would like to be able to view the weather at my jobsite
+   * When I'm on the /jobsites/:id/weather page:
+      * I can view the current and forecasted weather for my job site including temperature, humidity, sunrise and sunset
+
+# Towers
+### Creating Towers
+### Viewing Towers
+### Editing Towers
+### Deleting Towers
+
+
+# Notes
+### Creating Notes
+### Viewing Notes
+### Editing Notes
+### Deleting Notes
+
+# Events
+### Creating Events
+### Viewing Events
+### Editing Events
+### Deleting Events
+
+
+# Chat
+### Viewing Chat
+### Creating Chats
+
