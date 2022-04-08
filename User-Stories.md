@@ -34,24 +34,26 @@
 
 # Job site
 
-### Create Job Site
+## Create Job Site
 * As a logged in user, I want to be able to post new Job sites.
     * When I'm on the /jobsites page:
-       * I can create and submit a new Job site.
-           * So that other users can see my spots.
+       * I can create and submit a new Job site so that other users can see my spots.
 
 
-Viewing Job Sites
-* As a logged in or logged out user, I want to be able to view the Job Sites that have been posted.
+## Viewing Job Sites
+* As a logged in user, I want to be able to view the Job Sites that have been posted.
 
-When I'm on the /spots page:
-I can view spots that have been posted.
-So that I can read and interact with the spots that were posted by other users.
-As a logged out user, I want to be able to view a specific spot and its associated reviews.
+   * When I'm on the /jobsites page:
+      * I can view Job Sites that have been posted so that I can read and interact with and join the Job Sites that were posted by other users.
 
-When I'm on the /spots/:id page:
-I can view the content of the Spot, as well as the associated reviews and information.
-So that I can read the Spot information and Reviews.
+* As a logged in user, I want to be able to view a specific Job Site and its inventory, teams, users, chats, notes, events and weather.
+   * When I'm on the /jobsites/:id page:
+     * I can view the inventory of the Job site by default so I can monitor the inventory at my current jobsite
+
+
+
+
+
 As a logged in user, I want to be able to view a specific Spot and its associated Reviews and Bookings.
 
 When I'm on the /spots/:id page:
