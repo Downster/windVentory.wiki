@@ -86,21 +86,23 @@
      * I can click "Delete" to permanently delete a Job Site I have posted. So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 
-Booking
-Create Booking
-As a logged in user, I want to be able to Book a Spot.
-When I'm on the /spots/:id page:
-I can Book a Spot if it is available.
-So that I can Book a Spot posted by another User.
-Viewing Bookings
-As a logged out user, I want to be able to view a specific Spot and the associated Bookings.
-When I'm on the /spots/:id page:
-I can view the content of the Spot, as well as the associated Bookings.
-So that I can see the Bookings associated with a specific Spot.
-As a logged in user, I want to be able to view a specific Spot and its associated Reviews and Bookings.
-When I'm on the /spots/:id page:
-I can view the content of the Spot, as well as the associated Reviews and Bookings.
-So that I can read and interact with the Reviews and Bookings posted by other Users.
+# Teams
+### Create Team
+
+* As a logged in user who is part of a job site, I want to be able to create a Team.
+   * When I'm on the /jobsites/:id/teams page:
+      * I can create a new team. So that I can see my teams inventory, my teammates, team notes, and team events
+
+### Viewing Teams
+* As a logged in user, who is part of a jobsite I want to be able to view my team inventory.
+   * When I'm on the /spots/:id/teams/materials page:
+      * I want my teams inventory to be displayed so that I can track my inventory
+
+* As a logged in user, who is part of a jobsite I want to be able to view my team members
+   * When I'm on the /spots/:id/teams/members page:
+     * I can view all my team members, and have the option to view their profile so I can see their preferences, increasing my work productivity
+
+
 Updating Bookings
 As a logged in user, I want to be able to edit my Bookings by clicking an Edit button associated with the Booking.
 When I'm on the /spots/:id or /users/:id/spots pages:
