@@ -59,6 +59,22 @@
   * When I'm on the /jobsites/:id page:
      * I can view the Job sites teams by clicking on the teams button in the navigation area on the left so I can view the current teams and join a team
 
+* As a logged in user, I want to be able to view a specific Job Site and its notes
+  * When I'm on the /jobsites/:id page:
+     * I can view the Job sites notes by clicking on the notes button in the navigation area on the left so I can view the current notes of the job site I am at
+
+* As a logged in user, I want to be able to view a specific Job Site and its events
+  * When I'm on the /jobsites/:id page:
+     * I can view the Job sites events by clicking on the events button in the navigation area on the left so I can view the current events
+
+* As a logged in user, I want to be able to view a specific Job Site and its chats
+  * When I'm on the /jobsites/:id page:
+     * I can view the Job sites chats by clicking on the chats button in the navigation area on the left so I can view the job site chat 
+
+* As a logged in user, I want to be able to view a specific Job Site and its weather
+  * When I'm on the /jobsites/:id page:
+     * I can view the Job sites weather by clicking on the weather button in the navigation area on the left so I can view the job site weather 
+
 When I'm on the /spots/:id page:
 I can view the content of the Spot, as well as the associated Reviews and Bookings.
 So that I can read and interact with the Spot by adding my own Review or Booking the spot I am viewing.
