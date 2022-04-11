@@ -16,7 +16,7 @@ windVentory uses the following API Routes
 * POST /jobsites/
 * GET /jobsites/:jobsiteId
 * GET /jobsites/:jobsiteId/members
-* GET /jobsites/:jobsiteId/chat
+* GET /jobsites/:jobsiteId/teams
 * GET /jobsites/:jobsiteId/notes
 * GET /jobsites/:jobsiteId/events
 * GET /jobsites/:jobsiteId/towers
