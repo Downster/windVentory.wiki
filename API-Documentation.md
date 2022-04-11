@@ -21,6 +21,7 @@ windVentory uses the following API Routes
 * GET /jobsites/:jobsiteId/events
 * GET /jobsites/:jobsiteId/towers
 * GET /jobsites/:jobsiteId/weather
+* GET /jobsites/:jobsiteId/rooms
 
 ### Tower Routes
 * POST /towers/
