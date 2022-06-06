@@ -35,7 +35,7 @@
 # Job site
 
 ## Create Job Site
-* As a logged in user, I want to be able to post new Job sites.
+* As an admin user, I want to be able to post new Job sites.
     * When I'm on the /jobsites page:
        * I can create and submit a new Job site so that other users can see my spots.
          * I would like to be able to include the site name, the client, the amount of teams at the jobsite and the latitude and longitdue of the jobsite upon creation
@@ -66,7 +66,7 @@
 
 
 ### Updating Job Sites
-* As a logged in user, I want to be able to edit my Job Site by clicking an Edit button associated with the Job Site anywhere that Job Site appears.
+* As an admin user, I want to be able to edit my Job Site by clicking an Edit button associated with the Job Site anywhere that Job Site appears.
    * When I'm on the /jobsites, or /jobsites/:id pages
       * I can click "Edit" to make permanent changes to Spots I have posted so that I can fix any errors I make in my Job Site information.
 
@@ -79,7 +79,7 @@
 # Teams
 ### Create Team
 
-* As a logged in user who is part of a job site, I want to be able to create a Team.
+* As a logged in user who is part of a job site and a lead or higher I want to be able to create a Team.
    * When I'm on the /jobsites/:id/teams page:
       * I can create a new team. So that I can see my teams inventory, my teammates, team notes, and team events
 
@@ -94,19 +94,30 @@
 
 
 ### Updating Teams
-* As a logged in user who is a part of a jobsite, I want to be able to edit my Team by clicking an Edit button associated with the Team.
+* As a logged in user who is a part of a jobsite and a lead or higher, I want to be able to edit my Team by clicking an Edit button associated with the Team.
    * When I'm on the /jobsites/:id/teams page:
      * I can click "Edit" to make permanent changes to the team I have created so that I can fix any errors I make in my Bookings.
 
 
 ### Deleting Teams
-* As a logged in user who is a part of a jobsite, I want to be able to delete my Team by clicking a Delete button associated with the team.
+* As a logged in user who is a part of a jobsite and a lead or higher, I want to be able to delete my Team by clicking a Delete button associated with the team.
     * When I'm on the /spots/:id/teams page:
-       *I can click "Delete" to permanently delete a Booking I have posted so that when my team is not on the jobsite, or the job is finished I can remove the team.
+       *I can click "Delete" to permanently delete a team I have posted so that when my team is not on the jobsite, or the job is finished I can remove the team.
 
 
 # Materials
-### Create Reviews
+
+### Add materials
+* As a member of a jobsite I would like to be able to add materials to my jobsite or team inventory.
+
+### Update materials
+* As a member of a jobsite I would like to be able to update materials in my jobsite or team inventory.
+
+### View materials
+* As a member of a jobsite I would like to be able to view materials in my jobsite or team inventory.
+
+### Delete materials
+* As a member of a jobsite I would like to be able to remove materials in my jobsite or team inventory.
 
 # Weather
 
