@@ -23,7 +23,7 @@
 ### Demo User
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
    * When I'm on either the /signup or /login pages:
-     * I can click on a Demo User button to log me in and allow me access as a normal user. So that I can test the site's features and functionality without needing to stop and enter credentials.
+     * I can click on a Demo User button to log me in and allow me access as an admin user. So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 
 ### Log Out
@@ -48,7 +48,7 @@
       * I can view Job Sites that have been posted so that I can join the Job Sites that were posted by other users.
 
 * As a logged in user, I want to be able to view my specific Job Site and its inventory
-   * When I'm on the /jobsites/:id page:
+   * When I'm on the /jobsites/:id/inventory page:
      * I can view the inventory of the Job site by default so I can monitor the inventory at my current jobsite
 
 
