@@ -60,25 +60,10 @@
   * When I'm on the /jobsites/:id page:
      * I can view the Job sites teams by clicking on the teams button in the navigation area on the left so I can view the current teams and join a team
 
-* As a logged in user  who is part of a jobsite, I want to be able to view my specific Job Sites notes
-  * When I'm on the /jobsites/:id page:
-     * I can view the Job sites notes by clicking on the notes button in the navigation area on the left so I can view the current notes of the job site I am at
-
-* As a logged in user who is part of a jobsite, I want to be able to view my specific Job Sites events
-  * When I'm on the /jobsites/:id page:
-     * I can view the Job sites events by clicking on the events button in the navigation area on the left so I can view the current events
-
-* As a logged in user who is part of a jobsite, I want to be able to view my specific Job Sites chats
-  * When I'm on the /jobsites/:id page:
-     * I can view the Job sites chats by clicking on the chats button in the navigation area on the left so I can view the job site chat 
-
 * As a logged in user who is part of a jobsite, I want to be able to view my specific Job Sites weather
   * When I'm on the /jobsites/:id page:
      * I can view the Job sites weather by clicking on the weather button in the navigation area on the left so I can view the job site weather 
 
-* As a logged in user who is part of a jobsite, I want to be able to view my specific Job Sites towers
-  * When I'm on the /jobsites/:id page:
-     * I can view the Job sites towers by clicking on the weather button in the navigation area on the left so I can view the job sites towers
 
 ### Updating Job Sites
 * As a logged in user, I want to be able to edit my Job Site by clicking an Edit button associated with the Job Site anywhere that Job Site appears.
@@ -107,14 +92,6 @@
    * When I'm on the /jobsites/:id/teams/members page:
      * I can view all my team members, and have the option to view their profile so I can see their preferences, increasing my work productivity
 
-* As a logged in user, who is part of a jobsite I want to be able to view my teams notes
-  * When I'm on the /jobsites/:id/teams/notes page:
-    * I can view all my teams notes, and who created it
-
-* As a logged in user, who is part of a jobsite I want to be able to view my teams events
-  * When I'm on the /jobsites/:id/teams/events page:
-    * I can view all my teams events, their due date and who created it
-
 
 ### Updating Teams
 * As a logged in user who is a part of a jobsite, I want to be able to edit my Team by clicking an Edit button associated with the Team.
@@ -138,25 +115,6 @@
 * As a logged in user who is a part of a jobsite I would like to be able to view the weather at my jobsite
    * When I'm on the /jobsites/:id/weather page:
       * I can view the current and forecasted weather for my job site including temperature, humidity, sunrise and sunset
-
-# Towers
-### Creating Towers
-### Viewing Towers
-### Editing Towers
-### Deleting Towers
-
-
-# Notes
-### Creating Notes
-### Viewing Notes
-### Editing Notes
-### Deleting Notes
-
-# Events
-### Creating Events
-### Viewing Events
-### Editing Events
-### Deleting Events
 
 
 # Chat
