@@ -7,7 +7,7 @@ windVentory uses the following API Routes
 * POST /auth/signup
 * GET /auth/unauthorized
 
-
+<!---
 ### Job Site Routes
 
 * GET /jobsites/
@@ -33,9 +33,17 @@ windVentory uses the following API Routes
 * GET /teams/:teamId/inventory
 
 
+-->
 
-### Chat Routes
-* POST /chats
+### Inventory Routes
+* GET /inventory - Get inventory
+* POST /inventory - Create an inventory item
+* PATCH /inventory/:itemId - Update an inventory item
+* DELETE /inventory/:itemId - Delete an inventory item
+
+
+### Message Routes
+* POST /message
 
 
 ### Room Routes
