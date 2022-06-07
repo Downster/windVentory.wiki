@@ -25,12 +25,12 @@ CRUD3
 * You can delete materials from the inventory
 * You can edit (update) materials in the inventory
 
-CRUD4 
+Bonus CRUD4 
 * As a member of a jobsite or a team you can join a chatroom for that specific team or jobsite and live chat within that room
 * Supervisors or leads can create chat rooms for their specific team
 * Supervisors can only create chat rooms for jobsites
 
-CRUD 5
+Bonus CRUD 5
 * You can see the weather at your specific jobsite
 
 
