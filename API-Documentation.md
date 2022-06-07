@@ -15,11 +15,7 @@ windVentory uses the following API Routes
 * GET /jobsites/
 * POST /jobsites/
 * GET /jobsites/:jobsiteId
-* GET /jobsites/:jobsiteId/members
 * GET /jobsites/:jobsiteId/teams
-* GET /jobsites/:jobsiteId/notes
-* GET /jobsites/:jobsiteId/events
-* GET /jobsites/:jobsiteId/towers
 * GET /jobsites/:jobsiteId/weather
 * GET /jobsites/:jobsiteId/rooms
 
@@ -34,8 +30,6 @@ windVentory uses the following API Routes
 * PATCH /teams/:teamId
 * PATCH /teams/:teamId/leave
 * PATCH /teams/:teamId/remove/:userId
-* GET /teams/:teamId/notes
-* GET /teams/:teamId/events
 * GET /teams/:teamId/chat
 * GET /teams/:teamId/members
 * GET /teams/:teamId/inventory
