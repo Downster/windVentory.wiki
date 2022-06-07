@@ -13,3 +13,7 @@
 # Inventory View 
 
 ![](https://i.imgur.com/pmIjoeo.png)
+
+# Weather View
+
+![](https://i.imgur.com/VaQKa5f.png)
