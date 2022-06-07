@@ -8,4 +8,4 @@
 
 # DB Diagram
 
-![](https://i.imgur.com/J2hRkEm.png)
+![](https://i.imgur.com/PI6qrWA.png)
