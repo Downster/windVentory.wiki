@@ -3,13 +3,14 @@ Welcome to the windVentory feature list!
 As a windVentory user you can expect to:
 
 
-CRUD1 (Already mostly done)
+<!--- CRUD1 (Already mostly done)
 * Create a jobsite if you are a user
 * Edit a jobsite if you are a user
 * Delete a jobsite if you are a user
 * View all jobsites if you are a user
 * Join a jobsite if you are a user
 * Leave a jobsite if you are a user
+-->
 
 CRUD2 (Already mostly done)
 * Create a team within a jobsite if you are a user
