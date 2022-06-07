@@ -25,6 +25,7 @@ As a windVentory user you can expect to:
 * You can add materials to the inventory
 * You can delete materials from the inventory
 * You can edit (update) materials in the inventory
+* You can read materials in the inventory
 
 # Chatrooms
 * Users can create Chatrooms
