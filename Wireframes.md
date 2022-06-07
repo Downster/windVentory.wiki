@@ -9,3 +9,7 @@
 # Admin Panel Layout
 
 ![Admin Panel Layout](https://i.imgur.com/3DnBR9j.png)
+
+# Inventory View 
+
+![](https://i.imgur.com/pmIjoeo.png)
