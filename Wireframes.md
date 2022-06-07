@@ -20,4 +20,4 @@
 
 # Chat View
 
-![](https://i.imgur.com/WyzSz33.png)
+![](https://i.imgur.com/9wY2d7R.png)
