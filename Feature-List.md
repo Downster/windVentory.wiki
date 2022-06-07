@@ -3,7 +3,7 @@ Welcome to the windVentory feature list!
 As a windVentory user you can expect to:
 
 
-CRUD1
+CRUD1 (Already mostly done)
 * Create a jobsite if you are a user
 * Edit a jobsite if you are a user
 * Delete a jobsite if you are a user
@@ -11,7 +11,7 @@ CRUD1
 * Join a jobsite if you are a user
 * Leave a jobsite if you are a user
 
-CRUD2
+CRUD2 (Already mostly done)
 * Create a team within a jobsite if you are a user
 * Edit a team within a jobsite if you are a user
 * Delete a team within a jobsite if you are a user
@@ -19,13 +19,13 @@ CRUD2
 * Join a team if you are a user
 * Leave a team if you are a user
 
-CRUD3
+CRUD3 (Not Done, doing for capstone passing)
 * As a memeber of a team or jobsite you can view your team or jobsite specific inventory
 * You can add materials to the inventory
 * You can delete materials from the inventory
 * You can edit (update) materials in the inventory
 
-Bonus CRUD4 
+CRUD4 (Not Done, doing for capstone passing)
 * As a member of a jobsite or a team you can join a chatroom for that specific team or jobsite and live chat within that room
 * Supervisors or leads can create chat rooms for their specific team
 * Supervisors can only create chat rooms for jobsites
