@@ -17,3 +17,7 @@
 # Weather View
 
 ![](https://i.imgur.com/VaQKa5f.png)
+
+# Chat View
+
+![](https://i.imgur.com/WyzSz33.png)
