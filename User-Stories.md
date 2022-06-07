@@ -119,6 +119,24 @@
 ### Delete materials
 * As a member of a jobsite I would like to be able to remove materials in my jobsite or team inventory.
 
+
+# Chat
+
+### Viewing Chat
+* I would like to be able to view my team and job site chats by clicking an easy to access link on the left of the page
+
+### Creating Chats
+* If i am the lead of my team or the supervisor at a job site I would like to be able to create a chat room for my team/job site
+
+### Editing Chats
+* If I am the lead of my team or the supervisor at a job site I would like to be able to edit the name of my chatroom
+
+### Deleting Chats
+* If I am the lead of my team or the supervisor at a job site I would like to be able to delete a chatroom
+
+### Live Chat
+* I would like to be able to create, read, update and delete any messages I send in the chatroom and have them update instantly.
+
 # Bonus FEATURES BELOW
 
 
@@ -131,7 +149,5 @@
       * I can view the current and forecasted weather for my job site including temperature, humidity, sunrise and sunset
 
 
-# Chat
-### Viewing Chat
-### Creating Chats
+
 
