@@ -12,27 +12,42 @@ As a windVentory user you can expect to:
 * Leave a jobsite if you are a user
 -->
 
-CRUD2 (Already mostly done)
+<!--- CRUD2 (Already mostly done)
 * Create a team within a jobsite if you are a user
 * Edit a team within a jobsite if you are a user
 * Delete a team within a jobsite if you are a user
 * View all teams at a particular jobsite if you are a user
 * Join a team if you are a user
 * Leave a team if you are a user
+-->
 
-CRUD3 (Not Done, doing for capstone passing)
-* As a memeber of a team or jobsite you can view your team or jobsite specific inventory
+# Materials Tracking
 * You can add materials to the inventory
 * You can delete materials from the inventory
 * You can edit (update) materials in the inventory
 
-CRUD4 (Not Done, doing for capstone passing)
+# Chatrooms
+* Users can create Chatrooms
+* Users can delete Chatrooms they created
+* Users can edit Chatrooms they created
+* Users can view Chatrooms and participate in chat
+
+# Live Chat
+* Users can read messages in real time
+* Users can edit messages in real time
+* Users can delete messages in real time
+* Users can create messages in real time
+
+<!---
 * As a member of a jobsite or a team you can join a chatroom for that specific team or jobsite and live chat within that room
 * Supervisors or leads can create chat rooms for their specific team
 * Supervisors can only create chat rooms for jobsites
+--> 
 
+<!---
 Bonus CRUD 5
 * You can see the weather at your specific jobsite
+-->
 
 
 
