@@ -31,7 +31,7 @@
     * While on any page of the site:
       * I can log out of my account and be redirected to a page displaying recent questions.So that I can easily log out to keep my information secure.
 
-
+<!---
 # Job site
 
 ## Create Job Site
@@ -104,39 +104,43 @@
     * When I'm on the /spots/:id/teams page:
        *I can click "Delete" to permanently delete a team I have posted so that when my team is not on the jobsite, or the job is finished I can remove the team.
 
+-->
+
 
 # Materials
 
 ### Add materials
-* As a member of a jobsite I would like to be able to add materials to my jobsite or team inventory.
+* As a user I would like to be able to add materials to the inventory.
 
 ### Update materials
-* As a member of a jobsite I would like to be able to update materials in my jobsite or team inventory.
+* As a user I would like to be able to update materials in the inventory.
 
 ### View materials
-* As a member of a jobsite I would like to be able to view materials in my jobsite or team inventory.
+* As a user I would like to be able to view materials in the inventory
 
 ### Delete materials
-* As a member of a jobsite I would like to be able to remove materials in my jobsite or team inventory.
+* As a use I would like to be able to remove materials in the inventory.
 
 
 # Chat
 
 ### Viewing Chat
-* I would like to be able to view my team and job site chats by clicking an easy to access link on the left of the page
+* I would like to be able to view different chatrooms through an easy to access link on the left of the page
 
 ### Creating Chats
-* If i am the lead of my team or the supervisor at a job site I would like to be able to create a chat room for my team/job site
+* As a user I would like to be able to create a chat room.
 
 ### Editing Chats
-* If I am the lead of my team or the supervisor at a job site I would like to be able to edit the name of my chatroom
+* As a user I would like to be able to edit the name of a chatroom I created
 
 ### Deleting Chats
-* If I am the lead of my team or the supervisor at a job site I would like to be able to delete a chatroom
+* As a user I would like to be able to delete a chatroom
 
 ### Live Chat
 * I would like to be able to create, read, update and delete any messages I send in the chatroom and have them update instantly.
 
+
+<!--
 # Bonus FEATURES BELOW
 
 
@@ -149,5 +153,7 @@
       * I can view the current and forecasted weather for my job site including temperature, humidity, sunrise and sunset
 
 
+
+-->
 
 
