@@ -4,17 +4,17 @@ As a windVentory user you can expect to:
 
 
 CRUD1
-* Create a jobsite if you are an admin user
-* Edit a jobsite if you are an admin user
-* Delete a jobsite if you are an admin user
+* Create a jobsite if you are a user
+* Edit a jobsite if you are a user
+* Delete a jobsite if you are a user
 * View all jobsites if you are a user
 * Join a jobsite if you are a user
 * Leave a jobsite if you are a user
 
 CRUD2
-* Create a team within a jobsite if you are a supervisor, lead or admin
-* Edit a team within a jobsite if you are a supervisor, lead or admin
-* Delete a team within a jobsite if you are a supersor, lead or admin
+* Create a team within a jobsite if you are a user
+* Edit a team within a jobsite if you are a user
+* Delete a team within a jobsite if you are a user
 * View all teams at a particular jobsite if you are a user
 * Join a team if you are a user
 * Leave a team if you are a user
