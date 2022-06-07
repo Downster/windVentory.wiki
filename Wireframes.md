@@ -4,7 +4,7 @@
 
 # Main Dashboard Layout
 
-![Windventory dashboard layout](https://i.imgur.com/NB2YK41.png)
+![Windventory dashboard layout](https://i.imgur.com/jOczYXm.png)
 
 # Admin Panel Layout
 
