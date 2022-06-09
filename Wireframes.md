@@ -7,11 +7,11 @@
 ![Windventory dashboard layout](https://i.imgur.com/jOczYXm.png)
 
 
-<!---
+
 # Admin Panel Layout
 
 ![Admin Panel Layout](https://i.imgur.com/UPd8EwD.png)
--->
+
 
 # Inventory View 
 
