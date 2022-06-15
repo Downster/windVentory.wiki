@@ -5,7 +5,6 @@ windVentory uses the following API Routes
 * POST /auth/login
 * GET /auth/logout
 * POST /auth/signup
-* GET /auth/unauthorized
 
 <!---
 ### Job Site Routes
